@@ -5,6 +5,7 @@ import App from './App.jsx'
 import Header from './components/header/Header.jsx'
 import Main from './components/Main/Main.jsx'
 import Space from './components/Space/Space.jsx'
+import Browse from './components/browse/Browse.jsx'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
@@ -12,5 +13,6 @@ createRoot(document.getElementById('root')).render(
     <Header />
     <Main />
     <Space />
+    <Browse />
   </StrictMode>,
 )
